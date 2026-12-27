@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imad Alzayat portfolio</title>
+<meta name="claude:search" content="Portfolio website of Imad Alzayat, a Senior Flutter Developer in Damascus. Visitors browse shipped iOS and Android apps, filter projects by field, read work experience and skills, and get in touch. Deep blue and coral, with drawn phone screens in English and Arabic. Also known as a developer personal site, online CV or resume page.">
+<meta name="description" content="Imad Alzayat, Senior Flutter Developer. iOS and Android apps for e-commerce, shipping, classifieds and location-based services.">
+<meta property="og:title" content="Imad Alzayat, Senior Flutter Developer">
+<meta property="og:description" content="iOS and Android apps for e-commerce, shipping, classifieds and location-based services.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06182b);--ink:light-dark(#08203a,#eef6ff);--mute:light-dark(#47607a,#a9bfd6);--line:light-dark(#cbdcec,#1f3b58);--panel:light-dark(#e3f2fd,#0c2540);--sky:#9bdcff;--deep:#0a2a4d;--hot:#ff7d5c;--link:light-dark(#0b57a8,#9bdcff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(48px,7vw,96px) max(16px,5vw,calc((100% - 1240px)/2))}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h2{font-size:clamp(32px,4.4vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h3{font-size:23px;line-height:1.25;font-weight:600;letter-spacing:-.01em}
+a{color:var(--link);text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:6px}
+.mute{color:var(--mute)}
+.dots li{position:relative;padding-left:20px;margin-top:8px}.dots li::before{content:"";position:absolute;left:2px;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--hot)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:12px;border:1.5px solid currentColor;background:none;font-weight:600;text-decoration:none;color:inherit}.btn.hot{background:var(--hot);border-color:var(--hot);color:#2b0d04}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:#fff;color:#08203a;padding:12px}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;align-items:center;gap:8px;padding:12px max(16px,5vw,calc((100% - 1240px)/2))}
+header a{color:#fff;text-decoration:none}
+.name{font-weight:600;font-size:18px;margin-right:auto;min-height:44px;display:flex;align-items:center}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 13px;font-size:15px}.links a:hover{text-decoration:underline}
+.ic{width:44px;height:44px;display:grid;place-items:center;border:1px solid #ffffff55;border-radius:12px;background:none;color:#fff;cursor:pointer;list-style:none}
+.ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.menu{display:none;position:relative}.menu summary::-webkit-details-marker{display:none}
+.menu div{position:absolute;right:0;top:52px;width:220px;background:#fff;border-radius:14px;padding:8px;box-shadow:0 14px 40px #0006}
+.menu div a{display:flex;align-items:center;min-height:46px;padding:0 14px;color:#08203a}
+@media(max-width:860px){.links{display:none}.menu{display:block}}
+</style>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top">
+<a class="name" href="#top">Imad Alzayat</a>
+<nav class="links" aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<button class="ic" id="theme" aria-label="Switch between light and dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+<details class="menu" id="menu"><summary class="ic" aria-label="Navigation menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div></details>
+</header>
+<main id="main">
+
+<style>
+.hero{background:linear-gradient(165deg,#0a2a4d 0 30%,#0f4f86);color:#fff;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:0;overflow:hidden;position:relative}
+.hero>*{position:relative}
+.arc{position:absolute!important;inset:0;width:100%;height:100%}
+.say{padding-block:56px}
+.say h1{font-size:clamp(42px,6.2vw,76px);line-height:1.02;font-weight:600;letter-spacing:-.04em}
+.role{font-size:19px;color:var(--sky);font-weight:500;margin-top:16px}
+.say .lead{font-size:17px;max-width:34em;margin:16px 0 28px;color:#e2f0fc}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.duo{height:560px;font-size:clamp(12px,1.35vw,15px)}
+.duo .ph{position:absolute}.duo .ph:nth-child(1){left:0;top:40px}.duo .ph:nth-child(2){right:0;top:130px}
+/* phone sketch */
+.ph{width:18em;height:37em;border-radius:3em;background:#04101d;padding:.7em;box-shadow:0 0 0 1px #6c93b8 inset,0 2em 4em #0007}
+.sc{height:100%;border-radius:2.4em;overflow:hidden;background:#f4f9fe;color:#0b2239;position:relative;line-height:1.35;display:flex;flex-direction:column}
+.sc::before{content:"";position:absolute;top:.7em;left:50%;translate:-50%;width:4.6em;height:1.2em;border-radius:1em;background:#04101d;z-index:2}
+.sc b{font-weight:600}.sc small{font-size:.78em;color:#50677e}
+.bar{padding:2.7em 1.2em .8em;font-weight:600;font-size:1.05em}
+.map{flex:1;background:#cfe8f7;display:block;width:100%}[dir=rtl] .map{transform:scaleX(-1)}
+.sheet{background:#fff;border-radius:1.6em 1.6em 0 0;margin-top:-1.6em;padding:1.2em;position:relative;display:grid;gap:.7em}
+.st{display:grid;grid-template-columns:1.1em 1fr auto;gap:.7em;align-items:center;font-size:.92em}.st i{width:1em;height:1em;border-radius:50%;background:#0f6fb8}.st.now i{background:#ff7d5c;box-shadow:0 0 0 .25em #ffd8cd}.st.next i{background:none;border:.16em solid #a9bfd6}
+.cta{background:#0f4f86;color:#fff;text-align:center;border-radius:.9em;padding:.7em;font-weight:600;font-size:.95em}
+.note{font-size:14px;color:#c7dff3;margin-top:20px}
+.facts{background:var(--hot);color:#2b0d04;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-block:28px}
+.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.facts dd{font-size:clamp(34px,4.4vw,52px);line-height:1.1;font-weight:600;letter-spacing:-.03em}.facts dt{font-size:15px;max-width:15em}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);gap:0}.say{padding-block:40px 28px}.duo{height:400px;width:100%;max-width:520px;margin:auto;font-size:clamp(9.6px,2.7vw,14px)}.duo .ph:nth-child(1){top:8px}.duo .ph:nth-child(2){top:64px}}
+@media(max-width:700px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band hero" aria-labelledby="h1">
+<svg class="arc" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#9bdcff" stroke-opacity=".22" stroke-width="2"><circle cx="980" cy="640" r="260"/><circle cx="980" cy="640" r="400"/><circle cx="980" cy="640" r="540"/><circle cx="980" cy="640" r="680"/></g></svg>
+<div class="say">
+<h1 id="h1">Imad Alzayat</h1>
+<p class="role">Senior Flutter Developer in Damascus, Syria</p>
+<p class="lead">I build iOS and Android apps for e-commerce, shipping, classifieds and location-based services, and release them to Google Play and the App Store, including apps in Arabic, English and Kurdish.</p>
+<div class="acts"><a class="btn hot" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+<p class="note">The phones show a drawn sample screen, in English and mirrored for Arabic.</p>
+</div>
+<div class="duo" id="duo" role="img" aria-label="Drawing of one order tracking screen on two phones, in English and mirrored in Arabic"></div>
+</section>
+<dl class="band facts">
+<div><dt>years building Flutter apps</dt><dd>6+</dd></div>
+<div><dt>apps on both Google Play and the App Store</dt><dd>3</dd></div>
+<div><dt>shorter loading time on Badinan Shop &amp; Ship</dt><dd>25%</dd></div>
+<div><dt>smaller app size on the same app</dt><dd>50%</dd></div>
+</dl>
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 48px;margin-bottom:36px}.top p{max-width:30em;color:var(--mute)}
+.app{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-radius:28px;overflow:hidden;background:var(--panel);margin-top:24px}
+.app:nth-of-type(even) .pic{order:2}
+.pic{height:100%;min-height:430px;overflow:hidden;display:flex;justify-content:center;padding-top:44px;font-size:15px;position:relative}
+.pic .ph{flex:none;margin-bottom:-12em}
+.app:nth-of-type(1) .pic{background:#9bdcff}.app:nth-of-type(2) .pic{background:#ff7d5c}.app:nth-of-type(3) .pic{background:#0f4f86}
+.txt{padding:clamp(24px,4vw,48px);align-self:center}.txt h3{font-size:clamp(26px,3vw,34px);margin:2px 0 10px}
+.txt .dots{margin:16px 0}
+.tech{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:14px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.go .btn{min-height:44px;padding:8px 18px;font-size:15px}
+.chips{display:flex;gap:.4em;padding:0 1.2em .8em;font-size:.82em}.chips span{padding:.35em .8em;border-radius:2em;background:#dcecf8}.chips span:first-child{background:#0f4f86;color:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.7em;padding:0 1.2em}.it{background:#fff;border-radius:1em;padding:.6em;font-size:.85em}.it svg{width:100%;display:block;border-radius:.7em;margin-bottom:.4em}
+.pay{margin:1em 1.2em;background:#fff;border-radius:1em;padding:.8em 1em;display:grid;gap:.4em;font-size:.9em}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.app .pic{order:0!important;min-height:0;height:330px;font-size:14px;padding-top:28px}}
+</style>
+<section class="band" id="work" aria-labelledby="hw">
+<div class="top"><h2 id="hw">Featured work</h2><p>Three apps you can download today, with what I built in each. The screens are drawings, not screenshots. Download figures are from December 2026.</p></div>
+<article class="app"><div class="pic" id="p1" role="img" aria-label="Drawing of a map with listing prices"></div><div class="txt"><p class="mute">Classifieds marketplace, 10K+ downloads on Google Play</p><h3>Dalelo</h3><p>Property, cars and services, connecting buyers with agencies and direct owners.</p>
+<ul class="dots"><li>Search with filters for location, price, specifications and condition, plus map-based browsing.</li><li>In-app chat, media editing and compression, deep linking, and Google, Facebook and Apple sign-in.</li><li>Kotlin and Swift platform channels, over-the-air updates, and separate staging and production flavors.</li><li>Arabic and English with full right-to-left support.</li></ul>
+<p class="tech">Flutter, Provider, GoRouter, Dio, REST APIs, Firebase (Auth, Cloud Messaging, Analytics, Crashlytics), Mixpanel, Shorebird, OpenStreetMap</p>
+<div class="go"><a class="btn" aria-label="Dalelo on Google Play" href="https://play.google.com/store/apps/details?id=com.dalelo">Google Play</a><a class="btn" aria-label="Dalelo on the App Store" href="https://apps.apple.com/us/app/dalelo-classifieds/id6751227721">App Store</a></div></div></article>
+<article class="app"><div class="pic" id="p2" role="img" aria-label="Drawing of a shop screen with payment options"></div><div class="txt"><p class="mute">Cross-border shopping, 50K+ downloads on Google Play</p><h3>Badinan Shop &amp; Ship</h3><p>Shopping and delivery for customers in Iraq, covering brands such as Shein, Temu and Zara.</p>
+<ul class="dots"><li>Performance work that cut both loading time and app size.</li><li>In-app store browsing, real-time order tracking, and prepaid, partial and postpaid payment.</li><li>Loyalty rewards and discounts.</li><li>Localized in Arabic, English and Kurdish.</li></ul>
+<p class="tech">Flutter, BLoC, Clean Architecture, Firebase, REST API, InAppWebView, Easy Localization, Flavors, Codemagic</p>
+<div class="go"><a class="btn" aria-label="Badinan Shop and Ship on Google Play" href="https://play.google.com/store/apps/details?id=com.badinangroup.badinanshipping">Google Play</a><a class="btn" aria-label="Badinan Shop and Ship on the App Store" href="https://apps.apple.com/sa/app/badinan-shop-ship/id6469454129">App Store</a></div></div></article>
+<article class="app"><div class="pic" id="p3" role="img" aria-label="Drawing of a shipment timeline"></div><div class="txt"><p class="mute">International shipping, 10K+ downloads on Google Play</p><h3>Shipshin</h3><p>For businesses and individuals receiving products from global brands.</p>
+<ul class="dots"><li>Real-time shipment tracking and order management.</li><li>Cache management that speeds up app loading.</li></ul>
+<p class="tech">Flutter, BLoC, Clean Architecture, Firebase, REST API, WebView, Easy Localization, Flavors, Codemagic</p>
+<div class="go"><a class="btn" aria-label="Shipshin on Google Play" href="https://play.google.com/store/apps/details?id=com.shipshin.app">Google Play</a><a class="btn" aria-label="Shipshin on the App Store" href="https://apps.apple.com/us/app/shipshin/id6743799380">App Store</a></div></div></article>
+</section>
+
+<style>
+.xp{background:var(--panel)}
+.job{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 40px;padding:28px 0;border-top:1px solid var(--line)}.job:first-child{margin-top:32px}
+.when{font-weight:600;color:var(--link)}
+@media(max-width:700px){.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band xp" id="experience" aria-labelledby="hx"><h2 id="hx">Professional experience</h2><ol>
+<li class="job"><div><p class="when">Aug 2025 – Present</p><h3>Growger</h3><p class="mute">United States</p></div><div><b>Senior Flutter Developer</b><ul class="dots"><li>Contribute to Flutter mobile app, backend, frontend and database development.</li><li>Develop, run and maintain test cases, analyze results and report issues.</li><li>Automate repetitive tasks and improve processes to raise performance and quality.</li><li>Work with product, design and operations teams on quality and data issues.</li></ul></div></li>
+<li class="job"><div><p class="when">Aug 2025 – Present</p><h3>ROBOTAT Technologies</h3><p class="mute">Kuala Lumpur, Malaysia</p></div><div><b>Senior Flutter Developer</b><ul class="dots"><li>Support mobile, backend, frontend and database development, including fixes and updates.</li><li>Oversee data entry and guide the team on quality standards.</li><li>Manage product taxonomies, categories and information architecture.</li><li>Identify and resolve operational bottlenecks.</li></ul></div></li>
+<li class="job"><div><p class="when">Jan 2022 – Oct 2025</p><h3>Badinan Soft</h3><p class="mute">Duhok, Iraq</p></div><div><b>Flutter Developer</b><ul class="dots"><li>Built mobile apps with responsive, adaptive interfaces alongside UI/UX designers.</li><li>Integrated REST API backends and improved app performance.</li><li>Released to Google Play and the App Store through Codemagic CI/CD pipelines.</li><li>Maintained code quality and debugged issues affecting performance and users.</li></ul></div></li>
+<li class="job"><div><p class="when">Nov 2020 – Nov 2021</p><h3>Unifi Solutions</h3><p class="mute">Quebec, Canada</p></div><div><b>Flutter Developer</b><ul class="dots"><li>Designed, built and optimized Flutter applications that consumed REST APIs.</li><li>Tracked Flutter updates and proposed upgrades in line with security and development best practices.</li></ul></div></li>
+<li class="job"><div><p class="when">May 2020 – Present</p><h3>Freelance</h3><p class="mute">Damascus, Syria</p></div><div><b>Flutter Developer</b><ul class="dots"><li>Design and build mobile apps, integrate REST APIs, and test and tune performance.</li><li>Handle store releases through Codemagic.</li></ul></div></li>
+</ol></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 56px;margin-top:36px}.sk h3{margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags li{border:1px solid var(--line);border-radius:10px;padding:5px 12px;font-size:15px}
+.ai{background:var(--deep);color:#fff;border-radius:28px;padding:clamp(24px,4vw,48px);margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 48px}.ai .tags li{border-color:#ffffff55}.ai .dots li:first-child{margin-top:0}.ai h3{font-size:clamp(24px,3vw,32px);margin-bottom:18px}
+@media(max-width:700px){.sk,.ai{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills" aria-labelledby="hs"><h2 id="hs">Technical expertise</h2>
+<div class="sk">
+<div><h3>Mobile</h3><ul class="tags"><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li><li>Java</li><li>Kotlin platform channels</li><li>Swift platform channels</li></ul></div>
+<div><h3>Architecture and state</h3><ul class="tags"><li>Clean Architecture</li><li>MVVM</li><li>MVC</li><li>SOLID</li><li>OOP</li><li>BLoC</li><li>Provider</li><li>GetX</li></ul></div>
+<div><h3>APIs and services</h3><ul class="tags"><li>REST APIs</li><li>Firebase Auth</li><li>Cloud Messaging</li><li>Analytics</li><li>Crashlytics</li><li>Firebase AI</li><li>Google Maps</li><li>OpenStreetMap</li><li>Mixpanel</li></ul></div>
+<div><h3>Delivery and tools</h3><ul class="tags"><li>Codemagic</li><li>Bitrize</li><li>Shorebird</li><li>Google Play</li><li>App Store</li><li>Git</li><li>Jira</li><li>Trello</li><li>Figma</li><li>Flutter DevTools</li></ul></div>
+</div>
+<div class="ai"><div><h3>AI-assisted development</h3><ul class="tags"><li>Cursor</li><li>Claude Code</li><li>Prompt engineering</li></ul></div><ul class="dots"><li>I use coding agents at work to build features, refactor code and fix bugs.</li><li>I write reusable prompts, project rules files and skills that guide the agents.</li><li>I apply AI to writing and checking tests, reviewing code and producing technical documentation.</li></ul></div>
+</section>
+
+<style>
+.all{background:var(--panel)}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}.fil button{min-height:44px;padding:8px 18px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg)}.fil button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,6fr) minmax(0,3fr);gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}.row[hidden]{display:none}.row .tech{border:0;padding:10px 0 0}
+#count{padding:8px 0 16px;color:var(--mute);font-size:15px}
+@media(max-width:760px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band all" id="projects" aria-labelledby="hp"><div class="top"><h2 id="hp">All projects</h2><p>Browse by field. Some apps belong to more than one.</p></div>
+<div class="fil" id="fil" role="group" aria-label="Filter projects by field"><button data-f="" aria-pressed="true">All</button><button data-f="c" aria-pressed="false">Commerce</button><button data-f="l" aria-pressed="false">Shipping and delivery</button><button data-f="m" aria-pressed="false">Maps and location</button><button data-f="e" aria-pressed="false">Entertainment</button></div>
+<p id="count" role="status">7 projects</p>
+<article class="row" data-t="cm"><h3>Dalelo</h3><p>Classifieds for property, cars and services.</p><p><a href="#work">See it in featured work</a></p></article>
+<article class="row" data-t="cl"><h3>Badinan Shop &amp; Ship</h3><p>Cross-border shopping and delivery for Iraq.</p><p><a href="#work">See it in featured work</a></p></article>
+<article class="row" data-t="l"><h3>Shipshin</h3><p>International shipping and shipment tracking.</p><p><a href="#work">See it in featured work</a></p></article>
+<article class="row" data-t="c"><h3>Market Majd Shop</h3><div><p>Business ordering app that connects companies with markets in Iraq and supports product marketing and sales.</p><ul class="dots"><li>Direct product ordering, full company catalogs, special offers and discounts.</li><li>Barcode scanning for fast, accurate product search.</li></ul></div><p class="tech">Flutter, BLoC, GetX, MVVM, Firebase, REST API, Codemagic</p></article>
+<article class="row" data-t="clm"><h3>Majd Sales Person</h3><div><p>Companion app to Majd Shop for product ordering and order follow-up.</p><ul class="dots"><li>Live order tracking on Google Maps, with real-time status and delivery progress.</li><li>Product ordering, catalog browsing and barcode search.</li></ul></div><p class="tech">Flutter, BLoC, GetX, MVVM, Firebase, REST API, Google Maps API, Codemagic</p></article>
+<article class="row" data-t="m"><h3>Zakho Fuel</h3><div><p>GPS-based app for finding the nearest gas and benzine stations.</p><ul class="dots"><li>Nearest-station detection with real-time distance, live navigation and route tracking.</li><li>Search by name, fuel type preferences, and station pages with prices, hours and contacts.</li></ul></div><p class="tech">Flutter, BLoC, Clean Architecture, Firebase, REST API, Google Maps, Geolocator, Easy Localization, Flavors, Codemagic</p></article>
+<article class="row" data-t="e"><h3>Show App</h3><div><p>Movie and TV show discovery with personalized lists.</p><ul class="dots"><li>Browsing by trending, top rated, popular and upcoming, with search and genre filters.</li><li>Ratings, favorites, watchlist, episode details, actor profiles, and light and dark themes.</li></ul></div><p class="tech">Flutter, BLoC, Clean Architecture, REST API, Easy Localization, Flavors, Codemagic</p></article>
+</section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px}.ab h2{margin-bottom:20px}.ab p+p{margin-top:14px}
+.con{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px 48px;align-items:end}
+.mail{display:inline-block;font-size:clamp(18px,3vw,32px);font-weight:600;color:var(--sky);margin:22px 0;overflow-wrap:anywhere}
+.con .acts{justify-content:flex-end}
+footer{background:var(--deep);color:#c7dff3;border-top:1px solid #ffffff2e;padding:22px max(16px,5vw,calc((100% - 1240px)/2));display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:15px}footer a{color:#fff;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.ab,.con{grid-template-columns:minmax(0,1fr)}.con .acts{justify-content:flex-start}}
+</style>
+<div class="band ab" id="about">
+<section aria-labelledby="ha"><h2 id="ha">About</h2><p>I’m a software engineer who has worked in Flutter since 2020, for teams in the United States, Malaysia, Iraq and Canada, and for freelance clients.</p><p>My work covers the full path of an app: interface, architecture, API integration, performance and store release.</p></section>
+<section aria-labelledby="he"><h2 id="he">Education</h2><p class="when">2016 – 2021</p><h3>Bachelor’s in Information Technology Engineering</h3><p class="mute">Damascus University, specialized in Software Engineering</p><p><b>Languages:</b> Arabic, and English at intermediate level (B1)</p></section>
+</div>
+<section class="band con" id="contact" aria-labelledby="hc"><div><h2 id="hc">Get in touch</h2><a class="mail" href="mailto:imad.alzayat.1999@gmail.com">imad.alzayat.1999@gmail.com</a><p>For Flutter roles, new apps or freelance projects, send me an email.</p></div>
+<div class="acts"><button class="btn hot" id="copy">Copy email</button><a class="btn" href="https://linkedin.com/in/imad-a-8075a01b6">LinkedIn</a><a class="btn" href="https://gitlab.com/imad.alzayat.1999">GitLab</a></div></section>
+</main>
+<footer><span>Imad Alzayat, Senior Flutter Developer</span><a href="#top">Back to top</a></footer>
+<script>
+{
+const $=i=>document.getElementById(i),root=document.documentElement;
+const ph=(h,d='ltr')=>`<div class="ph" aria-hidden="true"><div class="sc" dir="${d}">${h}</div></div>`;
+const land='<path d="M0 0h90l-14 70-76 24zM120 0h120v62l-104 22zM0 130l78-24 30 66-20 88H0zM136 116l104-24v110l-86 14zM150 244l90-14v70H120z" fill="#eaf6fd"/>';
+const route=`<svg class="map" viewBox="0 0 240 260" preserveAspectRatio="xMidYMid slice">${land}<path d="M44 40C130 40 60 118 122 128s30 74 74 72" fill="none" stroke="#0f6fb8" stroke-width="6" stroke-linecap="round"/><circle cx="44" cy="40" r="9" fill="#0f4f86"/><circle cx="122" cy="128" r="17" fill="#ff7d5c"/><path d="M114 122h16v13h-16zM114 126h16M122 122v5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="196" cy="200" r="10" fill="#fff" stroke="#0f4f86" stroke-width="5"/></svg>`;
+const track=t=>`<div class="bar">${t[0]}</div>${route}<div class="sheet"><b>${t[1]}</b>${[2,3,4].map((n,i)=>`<div class="st ${['','now','next'][i]}"><i></i><span>${t[n]}</span></div>`).join('')}<div class="cta">${t[5]}</div></div>`;
+$('duo').innerHTML=ph(track(['Track order','Arriving today','Picked up','On the way','Delivered','Call driver']))+ph(track(['تتبع الطلب','يصل اليوم','تم الاستلام','في الطريق','تم التوصيل','اتصل بالسائق']),'rtl');
+const pin=(x,y,s,c)=>`<g transform="translate(${x} ${y})"><path d="M-26-12h52v24H6l-6 8-6-8h-20z" fill="${c}"/><text y="5" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">${s}</text></g>`;
+$('p1').innerHTML=ph(`<div class="bar">Homes near you</div><div class="chips"><span>Property</span><span>Cars</span><span>Services</span></div><svg class="map" viewBox="0 0 240 300" preserveAspectRatio="xMidYMid slice">${land}${pin(66,60,'$420','#0f4f86')}${pin(168,96,'$350','#ff7d5c')}${pin(84,178,'$510','#0f4f86')}${pin(180,214,'$290','#0f4f86')}</svg>`);
+const it=(c,p,n)=>`<div class="it"><svg viewBox="0 0 80 70"><path d="M0 0h80v70H0z" fill="${c}"/>${p}</svg><b>${n}</b></div>`;
+$('p2').innerHTML=ph(`<div class="bar">Shop</div><div class="grid2">${it('#cfe8f7','<path d="M28 14l-16 10 6 12 8-4v28h28V32l8 4 6-12-16-10q-12 9-24 0z" fill="#0f6fb8"/>','T-shirt')}${it('#ffd8cd','<path d="M10 42q14-2 22-18l12 12q10 8 26 10v8H10z" fill="#e2512c"/><path d="M10 54h60v6H10z" fill="#fff"/>','Sneakers')}${it('#ffe9b8','<path d="M20 28h40l5 32H15z" fill="#b8791a"/><path d="M29 28q0-16 11-16t11 16" fill="none" stroke="#b8791a" stroke-width="4"/>','Bag')}${it('#d9e2f5','<path d="M33 8h14l2 14H31zM31 48h18l-2 14H33z" fill="#53698c"/><circle cx="40" cy="35" r="17" fill="#0b2239"/><path d="M40 25v10l7 4" stroke="#fff" stroke-width="3" fill="none"/>','Watch')}</div><div class="pay"><b>Payment</b>${['Pay now','Pay part now','Pay on delivery'].map((s,i)=>`<div class="st ${i==1?'now':'next'}"><i></i><span>${s}</span></div>`).join('')}</div>`);
+$('p3').innerHTML=ph(`<div class="bar">Your shipment</div><svg viewBox="0 0 240 130" style="background:#cfe8f7;flex:none"><path d="M0 104h240v26H0z" fill="#0f6fb8"/><path d="M42 84h156l-18 28H60z" fill="#0b2239"/><path d="M66 62h28v22H66zM126 62h28v22h-28z" fill="#ff7d5c"/><path d="M96 62h28v22H96zM81 38h28v22H81z" fill="#0f4f86"/><path d="M112 38h28v22h-28z" fill="#ffc9b8"/><path d="M160 44h22v40h-22z" fill="#fff"/></svg><div class="pay">${[['Order received',''],['Left warehouse',''],['In transit','now'],['Customs','next'],['Out for delivery','next']].map(s=>`<div class="st ${s[1]}" style="padding:.35em 0"><i></i><span>${s[0]}</span></div>`).join('')}</div>`);
+$('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;let n=0;
+for(const x of $('fil').children)x.setAttribute('aria-pressed',x===b);
+for(const r of document.querySelectorAll('.row')){r.hidden=!r.dataset.t.includes(b.dataset.f);n+=!r.hidden}
+$('count').textContent=n+(n===1?' project':' projects')};
+try{const s=localStorage.getItem('theme');if(s)root.dataset.theme=s}catch{}
+$('theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch{}};
+$('menu').onclick=e=>{if(e.target.closest('a'))$('menu').open=false};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('imad.alzayat.1999@gmail.com');$('copy').textContent='Email copied'}catch{$('copy').textContent='Select the address to copy'}setTimeout(()=>$('copy').textContent='Copy email',2500)};
+}
+</script>
+</body>
+</html>
